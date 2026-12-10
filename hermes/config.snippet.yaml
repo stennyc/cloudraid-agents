@@ -1,0 +1,26 @@
+# Hermes（Nous Research）接入
+#
+# 把下面这段合并进 ~/.hermes/config.yaml。
+# 注意：args 里的路径务必替换为本仓库 scripts/mcp-bridge.js 的绝对路径。
+
+mcp_servers:
+  cloudraids:
+    command: node
+    args:
+      - /ABSOLUTE/PATH/TO/cloudraid-agents/scripts/mcp-bridge.js
+    # 可选：只暴露部分工具时用 include 收敛（示例见下）
+    # tools:
+    #   include:
+    #     - cloud_list_accounts
+    #     - files_list
+    #     - album_list
+    #     - playlist_list
+    # 可选：本服务器没有 prompt，可关闭 prompts 发现
+    prompts: false
+
+# 若你的 Hermes 使用 TOML（~/.hermes/config.toml），等价写法：
+#
+# [[mcp_servers]]
+# name = "cloudraids"
+# command = "node"
+# args = ["/ABSOLUTE/PATH/TO/cloudraid-agents/scripts/mcp-bridge.js"]

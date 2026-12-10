@@ -1,0 +1,22 @@
+{
+  "name": "cloudraid",
+  "version": "0.1.0",
+  "description": "把本机 CloudRaids 网盘的内置 MCP 服务器接入 Claude Code：文件、相册、歌单、笔记、影视、分享、RAID、云盘全量工具，共 50 个。",
+  "author": {
+    "name": "CloudRaids",
+    "url": "https://cloudraids.com"
+  },
+  "homepage": "https://cloudraids.com",
+  "repository": "https://github.com/stennyc/cloudraid-agents",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "cloudraids",
+    "cloud-storage",
+    "rclone",
+    "photos",
+    "music",
+    "notes",
+    "raid"
+  ]
+}

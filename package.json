@@ -1,0 +1,19 @@
+{
+  "name": "cloudraid-agents",
+  "version": "0.1.0",
+  "private": true,
+  "description": "把本机 CloudRaids 网盘的内置 MCP 服务器接入 Claude Code / Claude Desktop / Hermes / OpenClaw / Coder 等 AI Agent。",
+  "type": "module",
+  "bin": {
+    "cloudraid-mcp-bridge": "scripts/mcp-bridge.js"
+  },
+  "scripts": {
+    "bridge": "node scripts/mcp-bridge.js",
+    "proxy": "node scripts/mcp-bridge.js --http 39322",
+    "print-config": "node scripts/print-config.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
